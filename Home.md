@@ -68,3 +68,15 @@ Welcome to the 2017-05-18-standrews wiki!
 * Sometimes difficult to keep up with the typing (less text would be better)
 * Could have been a bit more advanced? (loops as a concept were covered in bash, so maybe could have been skipped or sped through)
 * Please pause to let us finish copying typing before running and discussing
+
+# Feedback from the Git lesson
+
+## Like:
+
+## Didn't like
+
+# Feedback from the Python lesson (Day 2)
+
+## Like
+
+## Didn't like
