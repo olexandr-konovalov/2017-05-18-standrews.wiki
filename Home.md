@@ -90,10 +90,10 @@ Welcome to the 2017-05-18-standrews wiki!
 - perhaps encourage questions
 - could have more check questions/exercises? (not really necessary, the class was very good)
 - lots of information to digest and everything moved quite quickly, especially when people had problems
-- sometimes difficult to follow all commands, would it be possible to <unclear> commands somewhere?
+- sometimes difficult to follow all commands, would it be possible to [unclear] commands somewhere?
 - some bits perhaps a bit fast (but not surprising because lots to get through in a short amount of time!). Would have loved more time in the day or the longer course
 - I feel the exercise should have started on GitHub - it's visually easier for starters. Once the operations are explained from there, then explanations could focus on some tasks on the command line. Now I know some things, but won't even be able to finalise tasks on GitHub alone :(
-- probably the "<unclear>" section could be better paced.
+- probably the "[unclear]" section could be better paced.
  
 # Feedback from the Python lesson (Day 2)
 
