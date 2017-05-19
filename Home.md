@@ -72,9 +72,29 @@ Welcome to the 2017-05-18-standrews wiki!
 # Feedback from the Git lesson
 
 ## Like:
+- Very informative. Exactly what I was after from this part of the workshop
+- Good group exercises, allows you to practice what was taught
+- I understand git so much better! Thank you! Liked the opportunity to try it myself
+- Nice, clear introduction to version control
+- Pace was great. GitHub explanations were very helpful and completed my prior knowledge
+- Enjoyed sorting out conflicts in git and learned a lot about git! Very helpful!
+- Good pace, interesting
+- Learning new information/methods
+- A very good introduction; good examples
+- Really helpful!
 
 ## Didn't like
-
+- would like to learn more about branch; it's a bit too quick; also, would be nice to use R file instead of txt file for demonstration
+- would be nice to try version control with python/jupyter
+- pace fast (will look at later at my own pace tho)
+- perhaps encourage questions
+- could have more check questions/exercises? (not really necessary, the class was very good)
+- lots of information to digest and everything moved quite quickly, especially when people had problems
+- sometimes difficult to follow all commands, would it be possible to <unclear> commands somewhere?
+- some bits perhaps a bit fast (but not surprising because lots to get through in a short amount of time!). Would have loved more time in the day or the longer course
+- I feel the exercise should have started on GitHub - it's visually easier for starters. Once the operations are explained from there, then explanations could focus on some tasks on the command line. Now I know some things, but won't even be able to finalise tasks on GitHub alone :(
+- probably the "<unclear>" section could be better paced.
+ 
 # Feedback from the Python lesson (Day 2)
 
 ## Like
