@@ -94,9 +94,19 @@ Welcome to the 2017-05-18-standrews wiki!
 - some bits perhaps a bit fast (but not surprising because lots to get through in a short amount of time!). Would have loved more time in the day or the longer course
 - I feel the exercise should have started on GitHub - it's visually easier for starters. Once the operations are explained from there, then explanations could focus on some tasks on the command line. Now I know some things, but won't even be able to finalise tasks on GitHub alone :(
 - probably the "[unclear]" section could be better paced.
+- It might be useful to teach Git in combination with LaTeX
  
 # Feedback from the Python lesson (Day 2)
 
 ## Like
+- group work; support by helpers
+- Exercises; support by helpers
+- Really useful - thanks!
+- Good pace, pauses to allow me to digest/catch-up were good
+- The workshop/Carpentry was indeed helpful in its entirety; I am looking forward for the real
 
 ## Didn't like
+- Avoid using the letter `l` (where possible)
+- Use of single letter `l` confused with `1` in rescale exercise
+- Probably more "textful" (as in NLTK) input for learners with humanities backrounds? 
+
